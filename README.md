@@ -1,16 +1,36 @@
-## Hi there 👋
 
-<!--
-**prayag-haridas/prayag-haridas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Prayag 👋
 
-Here are some ideas to get you started:
+### Data Analyst | Python | SQL | Power BI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Data Analytics enthusiast with a background in Product Design and UI/UX. I enjoy exploring data, identifying patterns, and turning raw information into meaningful insights that can support better business and product decisions.
+
+I've completed training in Data Science and Machine Learning, with hands-on experience in Python, SQL, data visualization, and exploratory data analysis. I'm currently focused on strengthening my analytical skills through practical projects and continuous learning.
+
+### 🛠️ Skills & Tools
+
+**Programming & Data Analysis**
+- Python (Pandas, NumPy)
+- SQL (MySQL)
+- Exploratory Data Analysis (EDA)
+- Data Cleaning & Preparation
+
+**Data Visualization**
+- Power BI
+- Tableau
+- Matplotlib & Seaborn
+
+**Machine Learning**
+- Scikit-learn
+- Regression & Classification
+- Clustering
+- Model Evaluation
+
+### 🌱 Currently
+- Building practical data analytics projects.
+- Strengthening my SQL and Python skills.
+- Exploring data storytelling and business analytics.
+
+### 🤝 Connect with me
+- [LinkedIn](YOUR_LINKEDIN_URL)
+- [Behance](https://www.behance.net/prayagharidas)
